@@ -3,9 +3,9 @@
     "conversation-navigator@agenthub.local": {
       "updates": [
         {
-          "version": "0.19.0",
-          "update_link": "https://github.com/TooTRUEtoBeGood/intLegions-Firefox-Releases/releases/download/v0.19.0/intLegions-Firefox-0.19.0-signed.xpi",
-          "update_hash": "sha256:44c02292cf3a778f644eef40c1d3dc4b2c64f69c0477289f270b206f91f7ab55",
+          "version": "0.19.1",
+          "update_link": "https://github.com/TooTRUEtoBeGood/intLegions-Firefox-Releases/releases/download/v0.19.1/intLegions-Firefox-0.19.1-signed.xpi",
+          "update_hash": "sha256:7098838e6855108ed69081da61a62f09e9d2a9007b7e5df199791f30211ec686",
           "applications": {
             "gecko": {
               "strict_min_version": "140.0"
